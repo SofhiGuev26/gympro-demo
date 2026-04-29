@@ -8,11 +8,11 @@
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
 [![Status](https://img.shields.io/badge/Estado-MVP%20Funcional-00E676?style=for-the-badge)]()
-[![Demo](https://img.shields.io/badge/▶%20Demo%20en%20Vivo-00E676?style=for-the-badge&logo=google-chrome&logoColor=white)](https://TU_USUARIO.github.io/gympro-demo/)
+[![Demo](https://img.shields.io/badge/▶%20Demo%20en%20Vivo-00E676?style=for-the-badge&logo=google-chrome&logoColor=white)](https://SofhiGuev26.github.io/gympro-demo/)
 
 <br>
 
-### 👉 [Probar Demo en Vivo](https://TU_USUARIO.github.io/gympro-demo/) 👈
+### 👉 [Probar Demo en Vivo](https://SofhiGuev26.github.io/gympro-demo/) 👈
 
 *Funciona directamente en el navegador — sin instalación*
 
@@ -161,7 +161,7 @@ Runtime        Node.js 18+
 
 <div align="center">
 
-### 🚀 [Probar Demo en Vivo](https://TU_USUARIO.github.io/gympro-demo/)
+### 🚀 [Probar Demo en Vivo](https://SofhiGuev26.github.io/gympro-demo/)
 
 Desarrollado con React + Vite | Diseño Apple-style | Mobile-first
 
